@@ -1,0 +1,395 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fbf8f3;
+    color: #302820;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* Navigation Bar */
+
+header {
+    border-bottom: 1px solid #e9e1d8;
+}
+
+.navbar {
+    width: 85%;
+    margin: auto;
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+.navbar h2 span {
+    color: #a16e58;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #786e65;
+    font-size: 14px;
+}
+
+.navbar a:hover {
+    color: #a16e58;
+}
+
+/* Hero Section */
+
+.hero {
+    width: 85%;
+    margin: auto;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding: 60px 0;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #a16e58;
+}
+
+.hero h3 {
+    color: #a16e58;
+    margin-bottom: 15px;
+}
+
+.hero-content p:not(.section-number) {
+    color: #786e65;
+}
+
+.desktop-photo {
+    width: 280px;
+    height: 350px;
+    padding: 10px;
+    background-color: #eadbd0;
+    transform: rotate(2deg);
+    flex-shrink: 0;
+}
+
+.desktop-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 11px 22px;
+    background-color: #302820;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.btn:hover {
+    background-color: #a16e58;
+}
+
+/* Mobile Photo */
+
+.mobile-photo {
+    display: none;
+}
+
+/* Common Sections */
+
+.content-section {
+    width: 85%;
+    margin: auto;
+    padding: 55px 0;
+    border-top: 1px solid #e9e1d8;
+}
+
+.content-section h2,
+.contact-section h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+.description {
+    max-width: 750px;
+    color: #786e65;
+}
+
+.personal-info {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.personal-info p {
+    color: #786e65;
+}
+
+.personal-info a {
+    color: #a16e58;
+    text-decoration: none;
+}
+
+/* Education Table */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fffefa;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e9e1d8;
+}
+
+th {
+    color: #a16e58;
+    font-size: 14px;
+}
+
+td {
+    color: #786e65;
+    font-size: 14px;
+}
+
+/* Skills */
+
+.skills-list {
+    padding-left: 25px;
+    color: #786e65;
+}
+
+.skills-list li {
+    padding: 5px;
+}
+
+/* Projects */
+
+.projects dt {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin: 20px 0 8px;
+}
+
+.projects dd {
+    color: #786e65;
+    margin-bottom: 8px;
+}
+
+/* Hobbies and Languages */
+
+.hobbies {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.hobbies ul {
+    padding-left: 25px;
+    color: #786e65;
+}
+
+/* Contact Section */
+
+.contact-section {
+    background-color: #eee5dc;
+    padding: 65px 7.5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+}
+
+.contact-info p {
+    color: #786e65;
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+form input,
+form textarea {
+    padding: 12px;
+    border: 1px solid #d9cec3;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: #fffefa;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: 2px solid #eadbd0;
+    border-color: #a16e58;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+form button {
+    width: fit-content;
+    padding: 12px 25px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 4px;
+    background-color: #302820;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #a16e58;
+}
+
+/* Footer */
+
+footer {
+    width: 85%;
+    margin: auto;
+    padding: 25px 0;
+    display: flex;
+    justify-content: space-between;
+    color: #786e65;
+    font-size: 13px;
+}
+
+footer a {
+    color: #a16e58;
+    text-decoration: none;
+}
+
+/* Responsive Mobile Design */
+
+@media screen and (max-width: 700px) {
+
+    .navbar {
+        width: 90%;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 15px 0;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        font-size: 12px;
+    }
+
+    /* Hide desktop photo */
+    .desktop-photo {
+        display: none;
+    }
+
+    /* Show mobile photo above introduction */
+    .mobile-photo {
+        display: block;
+        width: 165px;
+        height: 190px;
+        margin: 35px auto 10px;
+        padding: 8px;
+        background-color: #eadbd0;
+        transform: rotate(-2deg);
+    }
+
+    .mobile-photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .hero {
+        width: 90%;
+        min-height: auto;
+        padding: 30px 0 45px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .content-section {
+        width: 90%;
+        padding: 40px 0;
+    }
+
+    .personal-info {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .hobbies {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        padding: 45px 5%;
+        gap: 30px;
+    }
+
+    footer {
+        width: 90%;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+}
